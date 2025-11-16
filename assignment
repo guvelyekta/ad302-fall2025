@@ -2,10 +2,9 @@ set.seed(1923)
 x <- rnorm(100, mean = 0, sd = 1)
 ortalama <- mean(x)
 std <- sd(x)
-minimum <- min(x)
-maksimum <- max(x)
-cat("---- Özet İstatistikler ----\n")
-cat("Ortalama:", ortalama, "\n")
-cat("Standart Sapma:", std, "\n")
-cat("Minimum:", minimum, "\n")
-cat("Maksimum:", maksimum, "\n")
+min <- min(x)
+max <- max(x)
+ortalama
+std
+min
+max
